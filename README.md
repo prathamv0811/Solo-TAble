@@ -37,8 +37,4 @@ This setup is designed to be accessible and reproducible.
 ![Top Down View](path/to/image2.jpg)
 
 ### Videos
-[Watch the Setup Video](link_to_video)
-
-## Getting Started
-
-*(Add instructions here on how to assemble the table or set up the software)*
+[Watch this final Demo Vedio](vedios/WhatsApp%20Video%202025-11-27%20at%2012.02.29%20AM.mp4)
