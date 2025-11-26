@@ -30,11 +30,17 @@ This setup is designed to be accessible and reproducible.
 *   **Connectivity:** Amkette USB 3.0 Hub
 *   **Power:** GM Power Strip
 
+## Supporters
+
+We would like to extend our heartfelt thanks to our supporters.
+
+A special thanks to **Dhruv diddi** from **solo tech** for funding this project and sponsoring the so101 lerobot arms. Your support has been invaluable to our progress.
+
 ## Gallery
 
 ### Images
-![Setup Front View](path/to/image1.jpg)
-![Top Down View](path/to/image2.jpg)
+![Setup Front View](images/WhatsApp%20Image%202025-11-27%20at%2012.44.34%20AM.jpeg)
+![Top Down View](images/WhatsApp%20Image%202025-11-27%20at%2012.45.33%20AM.jpeg)
 
 ### Videos
 [Watch this final Demo Vedio](vedios/WhatsApp%20Video%202025-11-27%20at%2012.02.29%20AM.mp4)
