@@ -43,4 +43,4 @@ A special thanks to **Dhruv diddi** from **solo tech** for funding this project 
 ![Top Down View](images/WhatsApp%20Image%202025-11-27%20at%2012.45.33%20AM.jpeg)
 
 ### Videos
-[Watch this final Demo Vedio](vedios/WhatsApp%20Video%202025-11-27%20at%2012.02.29%20AM.mp4)
+[![Watch this final Demo Vedio](https://img.youtube.com/vi/DgqNuA9JN8E/0.jpg)](https://youtu.be/DgqNuA9JN8E?si=dZ4XqAsojf74nYOQ)
